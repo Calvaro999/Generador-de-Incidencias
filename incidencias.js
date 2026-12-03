@@ -120,7 +120,13 @@ function generarIncidencia(categoria) {
     const salida = document.getElementById("ticket-salida");
     if (salida) {
       salida.textContent = incidencia;
+      const prioridad = typeof extraerPrioridad === "function" ? extraerPrioridad(incidencia) : "media";
+      salida.className = `ticket-texto prioridad-${prioridad}`;
     }
+  }
+
+  if (typeof agregarAlHistorial === "function") {
+    agregarAlHistorial(incidencia);
   }
 
   return incidencia;
@@ -134,6 +140,11 @@ if (typeof document !== "undefined") {
       const categoria = selector ? selector.value : "todas";
       generarIncidencia(categoria);
     });
+  }
+
+  const botonLimpiar = document.getElementById("btn-limpiar");
+  if (botonLimpiar && typeof limpiarHistorial === "function") {
+    botonLimpiar.addEventListener("click", limpiarHistorial);
   }
 
   generarIncidencia("todas");
