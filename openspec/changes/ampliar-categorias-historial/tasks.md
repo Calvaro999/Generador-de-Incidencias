@@ -10,7 +10,7 @@
 
 ## 3. Módulo de lógica de historial (`historial.js` + integración)
 
-- [ ] 3.1 Implementar en `historial.js` la lógica modular de historial (máximo 5 elementos, el más reciente arriba, botón limpiar historial) e integrarla con el selector de categoría en `incidencias.js`, verificando con Node.js el límite de 5 elementos, la preservación del historial al cambiar categoría y la limpieza.
+- [x] 3.1 Implementar en `historial.js` la lógica modular de historial (máximo 5 elementos, el más reciente arriba, botón limpiar historial) e integrarla con el selector de categoría en `incidencias.js`, verificando con Node.js el límite de 5 elementos, la preservación del historial al cambiar categoría y la limpieza.
 
 ## 4. Módulo de estilos (`styles.css`) y verificación integral
 
