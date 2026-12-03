@@ -2,7 +2,7 @@
 
 ## 1. Módulo de gramática por categorías (`incidencias.js`)
 
-- [ ] 1.1 Ampliar `incidencias.js` con subreglas por categoría (`inicioHardware`, `inicioRed`, `inicioSoftware`, además de `inicio` para "Todas"), manteniendo `new Aventura("es")`, `fijarGramatica(...)`, `probarGramatica(...)` y `expandirGramatica(...)`, y verificar con Node.js que todas las categorías expanden sin referencias rotas.
+- [x] 1.1 Ampliar `incidencias.js` con subreglas por categoría (`inicioHardware`, `inicioRed`, `inicioSoftware`, además de `inicio` para "Todas"), manteniendo `new Aventura("es")`, `fijarGramatica(...)`, `probarGramatica(...)` y `expandirGramatica(...)`, y verificar con Node.js que todas las categorías expanden sin referencias rotas.
 
 ## 2. Módulo de interfaz HTML (`index.html`)
 
