@@ -14,4 +14,4 @@
 
 ## 4. Módulo de estilos (`styles.css`) y verificación integral
 
-- [ ] 4.1 Añadir estilos limpios en `styles.css` para diferenciar visualmente el ticket actual, los badges de prioridad (`BAJA`, `MEDIA`, `ALTA`, `CRÍTICA`) y el historial, y verificar la carga completa en servidor local/navegador sin errores de consola.
+- [x] 4.1 Añadir estilos limpios en `styles.css` para diferenciar visualmente el ticket actual, los badges de prioridad (`BAJA`, `MEDIA`, `ALTA`, `CRÍTICA`) y el historial, y verificar la carga completa en servidor local/navegador sin errores de consola.

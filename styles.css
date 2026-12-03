@@ -1,0 +1,191 @@
+:root {
+  --fondo: #f4f6f9;
+  --superficie: #ffffff;
+  --texto: #1f2937;
+  --texto-suave: #6b7280;
+  --borde: #e5e7eb;
+  --primario: #2563eb;
+  --primario-hover: #1d4ed8;
+  --peligro: #dc2626;
+  --alta: #ea580c;
+  --media: #d97706;
+  --baja: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+.contenedor {
+  max-width: 820px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.cabecera {
+  margin-bottom: 1.5rem;
+}
+
+.cabecera h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.6rem;
+}
+
+.subtitulo {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  background: var(--superficie);
+  padding: 1rem;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.campo-categoria {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.campo-categoria label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+select,
+button {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+}
+
+select {
+  background: var(--superficie);
+  color: var(--texto);
+}
+
+button {
+  cursor: pointer;
+  font-weight: 600;
+  background: var(--primario);
+  color: #ffffff;
+  border-color: var(--primario);
+  transition: background-color 0.15s ease;
+}
+
+button:hover {
+  background: var(--primario-hover);
+}
+
+.btn-secundario {
+  background: transparent;
+  color: var(--texto);
+  border-color: var(--borde);
+}
+
+.btn-secundario:hover {
+  background: #f3f4f6;
+}
+
+.tarjeta-ticket,
+.panel-historial {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.tarjeta-ticket h2,
+.panel-historial h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.ticket-texto {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #f9fafb;
+  border-left: 5px solid var(--primario);
+  font-weight: 500;
+}
+
+.historial-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.historial-cabecera h2 {
+  margin: 0;
+}
+
+.historial-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.historial-item {
+  display: flex;
+  gap: 0.65rem;
+  align-items: baseline;
+  padding: 0.7rem 0.85rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  border-left: 4px solid var(--borde);
+  font-size: 0.92rem;
+}
+
+.historial-indice {
+  font-weight: 700;
+  color: var(--texto-suave);
+  min-width: 1.75rem;
+}
+
+.historial-vacio {
+  color: var(--texto-suave);
+  font-style: italic;
+  padding: 0.5rem 0;
+}
+
+.prioridad-baja {
+  border-left-color: var(--baja);
+}
+
+.prioridad-media {
+  border-left-color: var(--media);
+}
+
+.prioridad-alta {
+  border-left-color: var(--alta);
+}
+
+.prioridad-critica {
+  border-left-color: var(--peligro);
+  background: #fef2f2;
+}
