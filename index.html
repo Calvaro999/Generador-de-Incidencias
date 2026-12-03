@@ -4,14 +4,45 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Generador de Incidencias - Soporte Técnico</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>CAU / Soporte Técnico — Generador de Incidencias</h1>
-  <button id="btn-generar">Nueva incidencia</button>
-  <p id="ticket-salida"></p>
+  <main class="contenedor">
+    <header class="cabecera">
+      <h1>CAU / Soporte Técnico — Generador de Incidencias</h1>
+      <p class="subtitulo">Panel de simulación de tickets mediante gramáticas libres de contexto (Aventura.js)</p>
+    </header>
 
-  <!-- Carga primero la librería Aventura.js y después tu gramática -->
+    <section class="controles" aria-label="Controles de generación">
+      <div class="campo-categoria">
+        <label for="select-categoria">Categoría:</label>
+        <select id="select-categoria">
+          <option value="todas" selected>Todas</option>
+          <option value="hardware">Hardware</option>
+          <option value="red">Red</option>
+          <option value="software">Software</option>
+        </select>
+      </div>
+      <button id="btn-generar" type="button">Nueva incidencia</button>
+    </section>
+
+    <section class="tarjeta-ticket" aria-live="polite">
+      <h2>Ticket actual</h2>
+      <p id="ticket-salida" class="ticket-texto"></p>
+    </section>
+
+    <section class="panel-historial" aria-label="Historial de incidencias">
+      <div class="historial-cabecera">
+        <h2>Últimos 5 tickets generados</h2>
+        <button id="btn-limpiar" type="button" class="btn-secundario">Limpiar historial</button>
+      </div>
+      <ul id="historial-lista" class="historial-lista"></ul>
+    </section>
+  </main>
+
+  <!-- Carga primero la librería Aventura.js, luego el módulo de historial y después incidencias.js -->
   <script src="aventura.js"></script>
+  <script src="historial.js"></script>
   <script src="incidencias.js"></script>
 </body>
 </html>
