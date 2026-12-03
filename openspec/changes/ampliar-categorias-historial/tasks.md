@@ -6,7 +6,7 @@
 
 ## 2. Módulo de interfaz HTML (`index.html`)
 
-- [ ] 2.1 Actualizar `index.html` con el selector de categoría (`<select id="select-categoria">` con opciones `Todas`, `Hardware`, `Red`, `Software`), el contenedor del historial (`#historial-lista`), el botón `#btn-limpiar` y los enlaces a `styles.css` y `historial.js`, verificando la estructura DOM válida.
+- [x] 2.1 Actualizar `index.html` con el selector de categoría (`<select id="select-categoria">` con opciones `Todas`, `Hardware`, `Red`, `Software`), el contenedor del historial (`#historial-lista`), el botón `#btn-limpiar` y los enlaces a `styles.css` y `historial.js`, verificando la estructura DOM válida.
 
 ## 3. Módulo de lógica de historial (`historial.js` + integración)
 
